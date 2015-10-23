@@ -5,4 +5,4 @@ by F. Costabile, M.I. Gualtieri, R. Luceri
 * [Superlinear bracketing method for solving nonlinear equations](http://www.sciencedirect.com/science/article/pii/S0096300313000052)
 by A. Suhadolnik.
 
-These method seems to be used only for real roots. 
+These method seems to be applicable only for real roots. 
