@@ -1,0 +1,1 @@
+# Solve characteristic equation
