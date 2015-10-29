@@ -4,6 +4,7 @@ The items in each block represent what we should work on in each version and wha
 
 ## PyMWM 0.1.0 ##
 
-* Create a module for root finding based on Muller's method
+* Mode sampling for cylindrical wave guide
+* Mode sampling for slab wave guide
 
 ## PyMWM 0.2.0 ##
