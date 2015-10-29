@@ -5,6 +5,7 @@ The items in each block represent what we should work on in each version and wha
 ## PyMWM 0.1.0 ##
 
 * Mode sampling for cylindrical wave guide
-* Mode sampling for slab wave guide
 
 ## PyMWM 0.2.0 ##
+
+* Add mode sampling for slab wave guide
