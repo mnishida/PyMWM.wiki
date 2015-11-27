@@ -8,7 +8,6 @@ Welcome to the PyMWM wiki!
      alt="attenuation constant" title="attenuation constant" width="400"/>
 
 * TE01  
-![TE01](images/TE01_electric.png "TE01")
 <img src="https://github.com/mnishida/PyMWM/wiki/images/TE01_electric.png"
      alt="TE01 electric field" title="TE01 electric field" width="300"/>
 <img src="https://github.com/mnishida/PyMWM/wiki/images/TE01_magnetic.png"
