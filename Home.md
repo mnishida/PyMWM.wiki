@@ -8,7 +8,7 @@ Welcome to the PyMWM wiki!
 <img src="https://github.com/mnishida/PyMWM/wiki/images/attenuation_constant.png"
      alt="attenuation constant" title="attenuation constant" width="400"/>
 
-### Electric field (left panel) and magnetic field (right panel) distributions  
+### Electric field and magnetic field distributions  
 * TE01  
 <img src="https://github.com/mnishida/PyMWM/wiki/images/TE01_electric.png"
      alt="TE01 electric field" title="TE01 electric field" width="300"/>
@@ -62,7 +62,7 @@ Welcome to the PyMWM wiki!
 <img src="https://github.com/mnishida/PyMWM/wiki/images/attenuation_constant_slit.png"
      alt="attenuation constant (slit)" title="attenuation constant (slit)" width="400"/>
 
-### Electric field (left panel) and magnetic field (right panel) distributions  
+### Electric field and magnetic field distributions  
 * TE1  
 <img src="https://github.com/mnishida/PyMWM/wiki/images/TE1_electric.png"
      alt="TE1 electric field" title="TE1 electric field" width="300"/>
@@ -104,7 +104,7 @@ Welcome to the PyMWM wiki!
 <img src="https://github.com/mnishida/PyMWM/wiki/images/TM3_magnetic.png"
      alt="TM3 magnetic field" title="TM3 magnetic field" width="300"/>
 
-### Ey (left panel), Hx (center panel) and Hz (right panel) distributions on x axis
+### Ey, Hx and Hz distributions on x axis
 * TE1  
 <img src="https://github.com/mnishida/PyMWM/wiki/images/TE1_Ey.png"
      alt="TE1 Ey" title="TE1 Ey" width="300"/>
@@ -134,7 +134,7 @@ Welcome to the PyMWM wiki!
 <img src="https://github.com/mnishida/PyMWM/wiki/images/TE4_Hz.png"
      alt="TE4 Hz" title="TE4 Hz" width="300"/>
 
-### Ex (left panel), Ez (center panel) and Hy (right panel) distributions on x axis
+### Ex, Ez and Hy distributions on x axis
 * TM0  
 <img src="https://github.com/mnishida/PyMWM/wiki/images/TM0_Ex.png"
      alt="TM0 Ex" title="TM0 Ex" width="300"/>
